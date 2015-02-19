@@ -1,31 +1,30 @@
-This wiki is under construction. (Duh!)
+# The [xcolor-solarized](https://github.com/Jubobs/xcolor-solarized) package
 
-## What is `xcolor-solarized`?
+## Overview
 
-`xcolor-solarized` is a LaTeX2e package built on top of the `xcolor` package that simply defines the 16 colors from Ethan Schoonover's popular [Solarized](http://ethanschoonover.com/solarized) color palette, for use in documents typeset with LaTeX & friends.
+[xcolor-solarized](https://github.com/Jubobs/xcolor-solarized) is a package built on top of the `xcolor` package that simply defines the 16 colors from Ethan Schoonover's popular [Solarized](http://ethanschoonover.com/solarized) color palette, for use in documents typeset with LaTeX & friends.
+
+## Screenshot
+
+Here is an example of [xcolor-solarized](https://github.com/Jubobs/xcolor-solarized) at work in a listing typeset with the [tcolorbox](https://www.ctan.org/pkg/tcolorbox) package.
 
 ![alt tag](http://i.stack.imgur.com/m01yQ.png)
 
-## Dependencies
+## User's guide
 
-To use `xcolor-solarized`, you need
+A complete [xcolor-solarized](https://github.com/Jubobs/xcolor-solarized) documentation is available on [CTAN](http://www.ctan.org/pkg/xcolor-solarized). This wiki only shows the bare essentials.
 
- - a LaTeX distribution,
- - the `xcolor` package.
+### Installing the package
 
-## How to you use `xcolor-solarized`
+[xcolor-solarized](https://github.com/Jubobs/xcolor-solarized) has been released on [CTAN](http://www.ctan.org/pkg/xcolor-solarized) and should soon become available in both MiKTeX and TeX Live (2014); you should then be able to install it directly through your package manager. Alternatively, if, for some reason, you want to install the package manually, you must download the [`xcolor-solarized.sty`](https://github.com/Jubobs/xcolor-solarized/blob/master/xcolor-solarized.sty) file and put it on a path that `pdflatex` (and friends) can see; the quickest (though not optimal) way to ensure that is to put `xcolor-solarized.sty` in the same folder as the `tex` file you're working on.
 
-Simply load the package somewhere in your preamble:
+### Loading the package
 
-```latex
-\usepackage{xcolor-solarized}
-```
+Simply write `\usepackage{xcolor-solarized}` somewhere in your preamble, preferably *after* loading the [kvoptions](http://www.ctan.org/pkg/kvoptions) and [xcolor](http://www.ctan.org/pkg/xcolor) packages, if you load the latter explicitly in your document. [xcolor-solarized](https://github.com/Jubobs/xcolor-solarized) currently offers only one (key-value) option called `prefix`.
 
-This will define the 16 Solarized colors as `solarized-<color-name>`. For instance, the [Solarized](http://ethanschoonover.com/solarized) color known as "base02" will be available as `solarized-base02`. See further down for an example of how those colors may be used in a LaTeX document.
+### Using the [Solarized](http://ethanschoonover.com/solarized) colors in your documents
 
-## Why is `xcolor-solarized` not available on CTAN and in TeX distributions?
-
-I plan to release the package on [CTAN](http://www.ctan.org) in the near future. It should then find its way into popular TeX distributions, such as TeX Live and MiKTeK, soon after.
+Loading the package will, by default, define the sixteen [Solarized](http://ethanschoonover.com/solarized) colors as `solarized-<color-name>`. For instance, the [Solarized](http://ethanschoonover.com/solarized) color known as "base02" will be available as `solarized-base02`. See further down for an example of how those colors may be used in a LaTeX document.
 
 ## An example
 
@@ -93,3 +92,16 @@ int main(int argc, char **argv) {
 \end{tcblisting}
 \end{document}
 ```
+
+## Bug Reports and Missing Features
+
+If you find a bug or if you would like to see a feature implemented in [xcolor-solarized](https://github.com/Jubobs/xcolor-solarized), please add an entry to the [issue tracker](https://github.com/Jubobs/xcolor-solarized/issues).
+
+## Support
+
+For support other than bug reports and feature requests, please use the excellent Q&A site [TeX StackExchange](http://tex.stackexchange.com), of which I am a member going by the name [*Jubobs*](http://tex.stackexchange.com/users/21891/jubobs). The site is frequented by great "TeXnicians" who should be able to answer your questions about [xcolor-solarized](https://github.com/Jubobs/xcolor-solarized) in case I'm temporarily unavailable.
+
+----
+
+19 February 2015,
+Julien Cretel
